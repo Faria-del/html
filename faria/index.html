@@ -1,0 +1,463 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="NSDA HTML Assignment">
+    <title>HTML Assignment</title>
+
+    <base target="_blank">
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 20px;
+        }
+
+        section {
+            margin-bottom: 30px;
+            padding: 10px;
+            border: 1px solid #ccc;
+        }
+
+        table,
+        th,
+        td {
+            border: 1px solid black;
+            border-collapse: collapse;
+            padding: 5px;
+        }
+    </style>
+
+    <link rel="icon" href="#">
+</head>
+
+<body>
+
+    <!-- Header -->
+    <header>
+        <h1>HTML Assignment</h1>
+    </header>
+
+    <!-- Navigation -->
+    <nav>
+        <a href="#text">Text</a> |
+        <a href="#list">Lists</a> |
+        <a href="#table">Table</a> |
+        <a href="#form">Form</a>
+    </nav>
+
+    <main>
+
+        <!-- Headings & Text -->
+        <section id="text">
+            <h1>Heading 1</h1>
+            <h2>Heading 2</h2>
+            <h3>Heading 3</h3>
+            <h4>Heading 4</h4>
+            <h5>Heading 5</h5>
+            <h6>Heading 6</h6>
+
+            <p>This is a paragraph.</p>
+
+            First Line<br>
+            Second Line
+
+            <hr>
+
+            <div>
+                This is a div with a
+                <span>span element</span>.
+            </div>
+
+            <pre>
+Preformatted Text
+Line 1
+Line 2
+            </pre>
+        </section>
+
+        <!-- Text Formatting -->
+        <section>
+            <p><strong>Strong Text</strong></p>
+            <p><b>Bold Text</b></p>
+            <p><em>Emphasized Text</em></p>
+            <p><i>Italic Text</i></p>
+            <p><mark>Highlighted Text</mark></p>
+            <p><small>Small Text</small></p>
+            <p><del>Deleted Text</del></p>
+            <p><ins>Inserted Text</ins></p>
+            <p>H<sub>2</sub>O</p>
+            <p>X<sup>2</sup></p>
+
+            <p><code>console.log()</code></p>
+            <p><kbd>Ctrl + C</kbd></p>
+            <p><samp>Hello World</samp></p>
+            <p><var>x</var> + <var>y</var></p>
+
+            <p>
+                <abbr title="HyperText Markup Language">HTML</abbr>
+            </p>
+
+            <p><cite>Harry Potter</cite></p>
+
+            <blockquote>
+                This is a blockquote.
+            </blockquote>
+
+            <p><q>Inline quotation</q></p>
+
+            <address>
+                Email: student@example.com
+            </address>
+
+            <p>
+                Class starts at
+                <time datetime="09:00">9:00 AM</time>
+            </p>
+
+            <p>
+                supercalifragilistic<wbr>expialidocious
+            </p>
+        </section>
+
+        <!-- Lists -->
+        <section id="list">
+
+            <h2>Unordered List</h2>
+            <ul>
+                <li>HTML</li>
+                <li>CSS</li>
+                <li>JavaScript</li>
+            </ul>
+
+            <h2>Ordered List</h2>
+            <ol>
+                <li>Plan</li>
+                <li>Build</li>
+                <li>Deploy</li>
+            </ol>
+
+            <h2>Description List</h2>
+            <dl>
+                <dt>HTML</dt>
+                <dd>Markup Language</dd>
+            </dl>
+
+        </section>
+
+        <!-- Links -->
+        <section>
+
+            <a href="https://www.google.com">Google</a><br>
+
+            <a href="mailto:test@gmail.com">Send Email</a><br>
+
+            <a href="#text">Jump to Text Section</a>
+
+        </section>
+
+        <!-- Images -->
+        <section>
+
+    <h2>Image Gallery</h2>
+
+    <figure>
+        <img src="/image/image.jpg" alt="Sample Image" width="300">
+        <figcaption>Figure 1: Sample Image</figcaption>
+    </figure>
+
+    <figure>
+        <img src="/image/sample-figure.jpg" alt="Sample Figure" width="300">
+        <figcaption>Figure 2: Sample Figure</figcaption>
+    </figure>
+
+    <figure>
+        <img src="/image/responsive-image.jpg" alt="Responsive Image" width="300">
+        <figcaption>Figure 3: Responsive Image</figcaption>
+    </figure>
+
+</section>
+
+        <!-- Audio -->
+        <section>
+
+    <h2>Audio Example</h2>
+
+    <audio controls>
+        <source src="/audio/Shin chan song CRAZY KIDS.mp3" type="audio/mpeg">
+        Your browser does not support the audio element.
+    </audio>
+
+    <p>
+        This audio is played using the HTML <strong>&lt;audio&gt;</strong> element.
+    </p>
+
+</section>
+
+        <!-- Video -->
+        <section>
+            <h2>File Video</h2>
+
+            <video controls width="300">
+                <source src="/video/Screen Recording 2026-07-16 004825.mp4" type="video/mp4">
+            </video>
+
+        </section>
+
+        <!-- iframe -->
+
+<!-- YouTube Video -->
+<section>
+
+    <h2>YouTube Video</h2>
+
+    <iframe width="560" height="315"
+        src="https://www.youtube.com/embed/020g-0hhCAU?si=nBfbZ1psrAn7Qske"
+        title="YouTube video player"
+        frameborder="0"
+        allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+        referrerpolicy="strict-origin-when-cross-origin"
+        allowfullscreen>
+</iframe>
+
+    <p>
+        watch this video on YouTube for more information.
+    </p>
+
+</section>
+        <!-- Embed -->
+        <section>
+
+            <embed src="/pdf/NSDA_HTML_Study_Notes.pdf"
+                type="application/pdf"
+                width="300"
+                height="200">
+
+            <object data="/pdf/NSDA_HTML_Study_Notes.pdf"
+                type="application/pdf"
+                width="300"
+                height="200">
+            </object>
+
+        </section>
+
+        <!-- Canvas -->
+        <section>
+
+            <canvas id="myCanvas"
+                width="200"
+                height="100">
+            </canvas>
+
+        </section>
+
+        <!-- SVG -->
+        <section>
+
+            <svg width="100" height="100">
+                <circle cx="50"
+                    cy="50"
+                    r="40"
+                    fill="pink" />
+            </svg>
+
+        </section>
+
+        <!-- Table -->
+        <section id="table">
+
+            <table>
+
+                <caption>Student Result</caption>
+
+                <colgroup>
+                    <col>
+                    <col>
+                </colgroup>
+
+                <thead>
+                    <tr>
+                        <th>Name</th>
+                        <th>Marks</th>
+                    </tr>
+                </thead>
+
+                <tbody>
+                    <tr>
+                        <td>Faria</td>
+                        <td>90</td>
+                    </tr>
+                </tbody>
+
+                <tfoot>
+                    <tr>
+                        <td>Total</td>
+                        <td>90</td>
+                    </tr>
+                </tfoot>
+
+            </table>
+
+        </section>
+
+        <!-- Form -->
+        <section id="form">
+
+            <form>
+
+                <fieldset>
+
+                    <legend>Student Information</legend>
+
+                    <label>Name:</label>
+                    <input type="text" placeholder="Enter nick name"><br><br>
+
+                    <label>Email:</label>
+                    <input type="email" placeholder="Enter your email"><br><br>
+
+                    <label>Password:</label>
+                    <input type="password" placeholder="Enter your password"><br><br>
+
+                    <label>Number:</label>
+                    <input type="number" placeholder="Enter a number"><br><br>
+
+                    <label>Date:</label>
+                    <input type="date"><br><br>
+
+                    <label>File:</label>
+                    <input type="file"><br><br>
+
+                    <label>Range:</label>
+                    <input type="range"><br><br>
+
+                    <label>Color:</label>
+                    <input type="color"><br><br>
+
+                    <input type="checkbox"> Gender
+                    <br>
+
+                    <input type="radio" name="gender"> Male
+                    <input type="radio" name="gender"> Female
+
+                    <br><br>
+
+                    <textarea rows="4" cols="30" placeholder="Enter your message by 100 words"></textarea>
+
+                    <br><br>
+
+                    <select>
+                        <optgroup label="Programming">
+                            <option>HTML</option>
+                            <option>javascript</option>
+                        </optgroup>
+                    </select>
+
+                    <br><br>
+
+                    <input list="browsers">
+
+                    <datalist id="browsers">
+                        <option value="Chrome">
+                        <option value="operamini">
+                    </datalist>
+
+                    <br><br>
+
+                    <output>Output</output>
+
+                    <br><br>
+
+                    <progress value="70" max="100"></progress>
+
+                    <br><br>
+
+                    <meter value="0.7">70%</meter>
+
+                    <br><br>
+
+                    <button type="submit">Submit</button>
+                    <button type="reset">Reset</button>
+
+                </fieldset>
+
+            </form>
+
+        </section>
+
+        <!-- Aside -->
+        <aside>
+            <p>Related Information</p>
+        </aside>
+
+        <!-- Details -->
+        <section>
+
+            <details>
+                <summary>Click Here</summary>
+                <p>Hidden Content</p>
+            </details>
+
+        </section>
+
+        <!-- Dialog -->
+        <section>
+
+            <dialog open>
+                This is a dialog box.
+            </dialog>
+
+        </section>
+
+        <!-- Image Map -->
+        <section>
+
+            <img src="image.jpg"
+                alt="Map"
+                usemap="#samplemap"
+                width="200">
+
+            <map name="samplemap">
+                <area shape="rect"
+                    coords="0,0,100,100"
+                    href="https://www.google.com"
+                    alt="Google">
+            </map>
+
+        </section>
+
+        <!-- Data -->
+        <section>
+
+            <data value="398">
+                Product #398
+            </data>
+
+        </section>
+
+        <!-- Template -->
+        <template id="card">
+            <p>This content is inside template.</p>
+        </template>
+
+    </main>
+
+    <!-- Footer -->
+    <footer>
+        <p>&copy; 2026 HTML Assignment NSDA</p>
+    </footer>
+
+    <!-- Noscript -->
+    <noscript>
+        JavaScript is disabled.
+    </noscript>
+
+    <!-- Script -->
+    <script>
+        console.log("HTML Assignment Loaded");
+    </script>
+
+</body>
+
+</html>
